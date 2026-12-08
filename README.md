@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Mohammed Jasil 👋
 
-<!--
-**mohammedjasiluk/mohammedjasiluk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🔐 Cybersecurity Enthusiast | Ethical Hacking Learner
 
-Here are some ideas to get you started:
+I'm passionate about cybersecurity, ethical hacking, and network security. I enjoy exploring security technologies, learning new tools, and building practical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🎓 BCA – Calicut University (2026)
+- 🔐 Interested in Cybersecurity & Ethical Hacking
+- 🛡️ Learning Network Security and Penetration Testing
+- 💻 Working with MySQL
+- 🔍 Practicing hands-on security labs
+- 🎯 Goal: Build a career in Cybersecurity
+
+### 🛠️ Skills & Technologies
+- Cybersecurity
+- Ethical Hacking
+- Kali Linux
+- Linux
+- Networking
+- MySQL
+- SQL
+
+### 📂 Projects
+- Crime Visions
+
+### 📫 Connect With Me
+- GitHub: Mohammed Jasil
+- Email: Mohammedjasil855@gmail.com
+
+---
+⭐ Always Learning | Always Exploring | Always Improving
